@@ -124,6 +124,7 @@
   # ──────────────────────────────────────────────
   programs.firefox.enable = true;  # Браузер Firefox
   programs.fish.enable    = true;  # Оболочка Fish (нужна для systemd-интеграции)
+  programs.steam.enable   = true;  # Steam (включает 32-битные библиотеки и udev-правила)
 
 
   # ──────────────────────────────────────────────
