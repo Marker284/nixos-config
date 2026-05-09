@@ -7,9 +7,7 @@
   # ──────────────────────────────────────────────
   # Импорты
   # ──────────────────────────────────────────────
-  imports = [
-    ./hardware-configuration.nix  # Результат автоматического сканирования железа
-  ];
+  imports = [];  # Железо подключается в flake.nix (device-specific)
 
 
   # ──────────────────────────────────────────────
@@ -25,10 +23,10 @@
   # Псевдонимы командной оболочки
   # ──────────────────────────────────────────────
   environment.shellAliases = {
-    nrs = "sudo nixos-rebuild switch --flake ~/.nixos#smallmarkerthinkpad";                                          # Применить конфиг
-    nrt = "sudo nixos-rebuild test   --flake ~/.nixos#smallmarkerthinkpad";                                          # Протестировать конфиг
-    nrb = "sudo nixos-rebuild boot   --flake ~/.nixos#smallmarkerthinkpad";                                          # Применить при следующей загрузке
-    nfu = "nix flake update --flake ~/.nixos && sudo nixos-rebuild switch --flake ~/.nixos#smallmarkerthinkpad";     # Обновить все пакеты и применить
+    nrs = "sudo nixos-rebuild switch --impure --flake ~/.nixos#smallmarkerthinkpad";                                          # Применить конфиг
+    nrt = "sudo nixos-rebuild test   --impure --flake ~/.nixos#smallmarkerthinkpad";                                          # Протестировать конфиг
+    nrb = "sudo nixos-rebuild boot   --impure --flake ~/.nixos#smallmarkerthinkpad";                                          # Применить при следующей загрузке
+    nfu = "nix flake update --flake ~/.nixos && sudo nixos-rebuild switch --impure --flake ~/.nixos#smallmarkerthinkpad";     # Обновить все пакеты и применить
     f   = "fastfetch";                                                                                                # Системная информация
   };
 

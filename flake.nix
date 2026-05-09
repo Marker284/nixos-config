@@ -16,7 +16,8 @@
     nixosConfigurations.smallmarkerthinkpad = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       modules = [
-        ./configuration.nix  # Основная конфигурация системы
+        ./configuration.nix                    # Основная конфигурация системы
+        /etc/nixos/hardware-configuration.nix  # Железо (генерируется на каждом устройстве)
       ];
     };
 
