@@ -25,10 +25,11 @@
   # Псевдонимы командной оболочки
   # ──────────────────────────────────────────────
   environment.shellAliases = {
-    nrs = "sudo nixos-rebuild switch --flake ~/.nixos#smallmarkerthinkpad";  # Применить конфиг
-    nrt = "sudo nixos-rebuild test   --flake ~/.nixos#smallmarkerthinkpad";  # Протестировать конфиг
-    nrb = "sudo nixos-rebuild boot   --flake ~/.nixos#smallmarkerthinkpad";  # Применить при следующей загрузке
-    f   = "fastfetch";                                                        # Системная информация
+    nrs = "sudo nixos-rebuild switch --flake ~/.nixos#smallmarkerthinkpad";                                          # Применить конфиг
+    nrt = "sudo nixos-rebuild test   --flake ~/.nixos#smallmarkerthinkpad";                                          # Протестировать конфиг
+    nrb = "sudo nixos-rebuild boot   --flake ~/.nixos#smallmarkerthinkpad";                                          # Применить при следующей загрузке
+    nfu = "cd ~/.nixos && nix flake update && sudo nixos-rebuild switch --flake ~/.nixos#smallmarkerthinkpad";       # Обновить все пакеты и применить
+    f   = "fastfetch";                                                                                                # Системная информация
   };
 
 
