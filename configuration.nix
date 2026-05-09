@@ -138,6 +138,7 @@
     spotify                        # Музыкальный стриминг
     obsidian                       # Заметки (Markdown)
     fastfetch                      # Системная информация в терминале
+    chafa                          # Вывод изображений в терминале (для fastfetch)
     fish                           # Командная оболочка Fish
     kdePackages.kate               # Текстовый редактор Kate
     kdePackages.dolphin            # Файловый менеджер Dolphin
