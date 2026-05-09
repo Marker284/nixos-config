@@ -5,7 +5,7 @@
   # Входные зависимости (sources)
   # ──────────────────────────────────────────────
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";  # Основной репозиторий пакетов
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.11";  # Стабильная ветка NixOS 25.11
   };
 
   # ──────────────────────────────────────────────
