@@ -143,7 +143,9 @@
     fish                           # Командная оболочка Fish
     kdePackages.kate               # Текстовый редактор Kate
     kdePackages.dolphin            # Файловый менеджер Dolphin
-    gnomeExtensions.dash-to-dock   # Расширение GNOME: Dock-панель
+    gnomeExtensions.dash-to-dock    # Расширение GNOME: Dock-панель
+    gnomeExtensions.blur-my-shell   # Расширение GNOME: размытие панели и дока
+    gnomeExtensions.gsconnect       # KDE Connect для GNOME (синхронизация с телефоном)
     claude-code-bin                # Claude Code (AI-ассистент в терминале)
     prismlauncher                  # Лаунчер Minecraft (Prism Launcher)
     git                            # Система контроля версий (нужна для флэйков)
