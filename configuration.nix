@@ -28,7 +28,7 @@
     nrs = "sudo nixos-rebuild switch --flake ~/.nixos#smallmarkerthinkpad";                                          # Применить конфиг
     nrt = "sudo nixos-rebuild test   --flake ~/.nixos#smallmarkerthinkpad";                                          # Протестировать конфиг
     nrb = "sudo nixos-rebuild boot   --flake ~/.nixos#smallmarkerthinkpad";                                          # Применить при следующей загрузке
-    nfu = "nix flake update ~/.nixos && sudo nixos-rebuild switch --flake ~/.nixos#smallmarkerthinkpad";             # Обновить все пакеты и применить
+    nfu = "nix flake update --flake ~/.nixos && sudo nixos-rebuild switch --flake ~/.nixos#smallmarkerthinkpad";     # Обновить все пакеты и применить
     f   = "fastfetch";                                                                                                # Системная информация
   };
 
