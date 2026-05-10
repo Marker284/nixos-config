@@ -146,10 +146,12 @@
     gnomeExtensions.blur-my-shell   # Расширение GNOME: размытие панели и дока
     gnomeExtensions.gsconnect       # KDE Connect для GNOME (синхронизация с телефоном)
     claude-code-bin                # Claude Code (AI-ассистент в терминале)
+    vesktop                        # Discord + Vencord (модифицированный клиент)
     vscode                         # Редактор кода
     nixd                           # Языковой сервер для Nix (автодополнение, ошибки)
     prismlauncher                  # Лаунчер Minecraft (Prism Launcher)
     git                            # Система контроля версий (нужна для флэйков)
+    vencord
   ];
 
 
