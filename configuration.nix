@@ -151,6 +151,7 @@
     nixd                           # Языковой сервер для Nix (автодополнение, ошибки)
     prismlauncher                  # Лаунчер Minecraft (Prism Launcher)
     git                            # Система контроля версий (нужна для флэйков)
+    gh                             # GitHub CLI (управление репозиториями)
     vencord
   ];
 
